@@ -77,4 +77,4 @@ The boot process is divided into stages because:
 - User space handles services and applications
 
 ---
-![[Pasted image 20260103233828.png]]
+<!-- Image reference removed: Pasted image 20260103233828.png (image not found in repository) -->

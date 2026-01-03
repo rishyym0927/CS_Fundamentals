@@ -3,7 +3,8 @@
 A deadlock is a situation in which a set of processes are permanently blocked because each process is waiting for a resource that is held by another process in the same set. Since none of the processes release their resources, the system cannot make progress.
 
 Deadlocks typically occur in systems where processes compete for multiple shared resources.
-![[Pasted image 20260103232338.png]]
+
+<!-- Image reference removed: Pasted image 20260103232338.png (image not found in repository) -->
 
 ---
 ## Necessary Conditions for Deadlock
