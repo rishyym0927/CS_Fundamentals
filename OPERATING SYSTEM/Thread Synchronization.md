@@ -56,4 +56,4 @@ Each mechanism serves a different purpose, and choosing the correct one depends 
 
 ---
 
-![[Pasted image 20260103230808.png]]
+<!-- Image reference removed: Pasted image 20260103230808.png (image not found in repository) -->

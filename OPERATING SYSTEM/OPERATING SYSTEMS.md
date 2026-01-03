@@ -39,7 +39,7 @@ A distributed operating system manages a group of independent computers and make
 2) Kernel mode has full access to the computer’s hardware and all system resources. Processes running in this mode can execute privileged instructions such as input/output operations, memory management, process control, and device management. Most applications normally run in user mode. Whenever an application needs to perform an operation that requires kernel privileges, it makes a system call. **A system call is a controlled request that transfers execution from user mode to kernel mode so that the operating system can safely perform the required task**.
 
 
-![[Pasted image 20260103214048.png]]
+<!-- Image reference removed: Pasted image 20260103214048.png (image not found in repository) -->
 
 
 ---
@@ -54,7 +54,7 @@ In a microkernel architecture, only the most essential services such as inter-pr
 ### c) Hybrid Kernel
 A hybrid kernel combines features of both monolithic and microkernel architectures. It keeps **performance-critical services** in kernel mode while moving less critical components to user space. This approach aims to balance performance, stability, and modularity. Hybrid kernels offer better reliability than monolithic kernels while avoiding some performance costs of microkernels. Examples of operating systems using a hybrid kernel architecture include **Windows and macOS.**
 
-![[Pasted image 20260103214416.png]]
+<!-- Image reference removed: Pasted image 20260103214416.png (image not found in repository) -->
 
 
 
@@ -86,7 +86,7 @@ I/O management is the responsibility of the operating system to control and coor
 | **Creation Overhead** | Creating a process is more expensive (requires more system resources). | Creating a thread is lighter and faster. |
 | **Failure Impact** | If one process crashes, others are usually unaffected. | If one thread crashes, it can affect the entire process. |
 
-**Read more at [[Process Vs Threads]]**
+**Read more at [Process Vs Threads](Process%20Vs%20Threads.md)**
 
 ---
 ## States of a Process
@@ -114,7 +114,7 @@ In this state, the process is ready to execute but has been temporarily removed 
 **Suspended Blocked**:  
 The process is suspended while it is waiting for an event or resource. Even if the required event occurs, the process cannot move to the ready state until it is brought back into main memory.
 
-![[Pasted image 20260103220904.png]]
+<!-- Image reference removed: Pasted image 20260103220904.png (image not found in repository) -->
 
 ---
 ## Context Switching
@@ -186,7 +186,7 @@ Pipes allow data to flow in one direction, usually between related processes. Na
 
 In short, IPC allows processes to exchange data and coordinate their execution safely.
 
-Read More About Thread Sync at [[Thread Synchronization]]
+Read More About Thread Sync at [Thread Synchronization](Thread%20Synchronization.md)
 
 ---
 ## 9. How does the CPU schedule processes?
@@ -297,7 +297,7 @@ A physical address is the **real address in RAM** where the data actually exists
 
 This separation allows the operating system to provide memory protection, process isolation, efficient memory usage, and the ability to run multiple programs simultaneously without conflicts.
 
-Read more about **Memory Allocation & Virtual Memory**  [[Memory Allocation & Virtual Memory]]
+Read more about **[Memory Allocation & Virtual Memory](Memory%20Allocation%20%26%20Virtual%20Memory.md)**
 
 ---
 ## 19. What is deadlock in operating systems?
@@ -317,7 +317,7 @@ Deadlock will appear if the system satisfies all of the following conditions:
 
 
 
-Read more about deadlock at [[Deadlock and Synchronization Problems]]
+Read more about deadlock at [Deadlock and Synchronization Problems](Deadlock%20and%20Synchronization%20Problems.md)
 
 ---
 # File System (Simplified Notes)
@@ -461,7 +461,7 @@ Authentication verifies the identity of a user using:
 
 ---
 
-1) Read more about booting of system at [[Boot Process in Operating Systems]]
+1) Read more about booting of system at [Boot Process in Operating Systems](Boot%20Process%20in%20Operating%20Systems.md)
 
 
 
